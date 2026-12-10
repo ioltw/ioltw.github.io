@@ -54,7 +54,7 @@ export default function Hackathon() {
 In 2019, for the first time, the event was divided into "Plugged-in" and "Unplugged" categories, held in parallel. In the "Plugged-in" category, participants explored how to use programming to automatically solve Linguistics Olympiad problems. In 2021, the event was combined with the "Chinese AI Knowledge Base and Natural Language Processing Core Tools Workshop," inviting friends interested in the intersection of AI and linguistics to participate.
 <br/><br/>
 Whether you analyze language with your brain or teach a computer to solve problems automatically, everyone is a language hacker!
-                  <br/><br/><a href="https://lope.linguistics.ntu.edu.tw/ioltw/linghacks21/">【4th Linguistics Hackathon (2021) Website】</a>
+                  <br/><br/><a href="https://web.archive.org/web/20260216101146/https://lope.linguistics.ntu.edu.tw/ioltw/linghacks21/">【4th Linguistics Hackathon (2021) Website】</a>
                 </p>
               </div>
             </div>

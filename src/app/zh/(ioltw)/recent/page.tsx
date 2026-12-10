@@ -1034,7 +1034,7 @@ export default function Recent() {
           </div>
           <div className="col-lg-7">
             <p>
-              請見 <a href="https://lope.linguistics.ntu.edu.tw/ioltw/zh/">【臺灣語奧舊版網站】</a>
+              請見 <a href="https://web.archive.org/web/20260314055245/https://lope.linguistics.ntu.edu.tw/ioltw/zh/">【臺灣語奧舊版網站】</a>
             </p>
           </div>
         </div>
