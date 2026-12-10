@@ -1065,7 +1065,7 @@ Registration for the preliminary selection round is still open—please be sure 
           </div>
           <div className="col-lg-7">
             <p>
-              Please visit the <a href="https://lope.linguistics.ntu.edu.tw/ioltw/zh/">【Old TOL Website】</a>
+              Please visit the <a href="https://web.archive.org/web/20260314055245/https://lope.linguistics.ntu.edu.tw/ioltw/zh/">【Old TOL Website】</a>
             </p>
           </div>
         </div>

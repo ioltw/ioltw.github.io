@@ -95,10 +95,10 @@ export default function LearningResources() {
                   <div className="icon-ul">
                     <ul>
                         <li>
-                            <a href="http://lope.linguistics.ntu.edu.tw/ioltw/linghacks21/" target="_blank" style={{color: "#2782ce"}}>第四屆語言分析黑客松網站</a>
+                            <a href="https://web.archive.org/web/20260216101146/https://lope.linguistics.ntu.edu.tw/ioltw/linghacks21/" target="_blank" style={{color: "#2782ce"}}>第四屆語言分析黑客松網站</a>
                         </li>
                         <li>
-                            <a href="http://lope.linguistics.ntu.edu.tw/ioltw/linghacks19/" target="_blank" style={{color: "#2782ce"}}>第三屆語言分析黑客松網站</a>
+                            <a href="https://web.archive.org/web/20260124032743/https://lope.linguistics.ntu.edu.tw/ioltw/linghacks19/" target="_blank" style={{color: "#2782ce"}}>第三屆語言分析黑客松網站</a>
                         </li>
                         <li>
                             <a href="https://drive.google.com/drive/folders/1vQx2vTwtFM1J9iRGWEX354EsMS9xLv?usp=sharing" target="_blank" style={{color: "#2782ce"}}>第二屆語言分析黑客松題目與解答</a>

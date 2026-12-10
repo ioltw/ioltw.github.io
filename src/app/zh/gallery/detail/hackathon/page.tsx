@@ -54,7 +54,7 @@ export default function Hackathon() {
                   2019年首次區分「插電組」以及「不插電組」，平行場次進行，插電組中我們要嘗試的是如何用程式自動解出語奧的題目；
                   2021年更合體「中文 AI 知識庫與自然語言處理核心套件研討會」，邀請對AI結合語言學有興趣的朋友參加。
                   <br/><br/>無論是以人腦進行語言分析，或是以人腦教電腦進行自動解題，大家都是語言黑客！
-                  <br/><br/><a href="https://lope.linguistics.ntu.edu.tw/ioltw/linghacks21/">【第四屆（2021）語言分析黑客松網站】</a>
+                  <br/><br/><a href="https://web.archive.org/web/20260216101146/https://lope.linguistics.ntu.edu.tw/ioltw/linghacks21/">【第四屆（2021）語言分析黑客松網站】</a>
                 </p>
               </div>
             </div>
