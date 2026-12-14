@@ -82,10 +82,10 @@ export default function AboutTol() {
                 <p>
                   Announced around the end of each year.
                 </p>
-                <a href="/pdf/2026TOL_rules.pdf" className="btn btn-outline-danger">Round 1 Guidelines for the 2026 International Linguistics Olympiad (IOL) Taiwan National Team Selection </a>
+                <a href="/pdf/2027TOL_rules_en.pdf" className="btn btn-outline-danger">Round 1 Guidelines for the 2027 International Linguistics Olympiad (IOL) Taiwan National Team Selection </a>
                 <a href="/pdf/2027TOL_nomination.pdf" className="btn btn-outline-danger">School Nomination Guidelines for the 2027 International Linguistics Olympiad (IOL) Taiwan National Team Selection </a>
                 <a href="/pdf/2027TOL_nomination2.pdf" className="btn btn-outline-danger">Homeschooler Nomination Guidelines for the 2027 International Linguistics Olympiad (IOL) Taiwan National Team Selection</a>
-                <a href="https://forms.gle/KNzQQDBM4wLgk3yM9" className="btn btn-outline-danger">Visit the TOL Round 1 registration system</a>
+                <a href="https://forms.gle/JwntdPeB7uKaQFLZA" className="btn btn-outline-danger">Register for TOL Round 1</a>
               </li>
             </ul>
 
