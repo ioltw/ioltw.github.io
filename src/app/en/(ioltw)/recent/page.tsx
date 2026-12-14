@@ -32,6 +32,87 @@ export default function Recent() {
           <p>Latest News</p>
         </div>
 
+<div className="row faq-item d-flex align-items-stretch">
+  <div className="col-lg-5">
+    <i className='bx bxs-pin'></i>
+    <h4><b>2026/12/14 ✨Registration for All Three Winter Events Opens Today! High School Nominations Close Tomorrow⏰</b></h4>
+  </div>
+  <div className="col-lg-7">
+    <p>
+      Registration for the three 2027 Taiwan International Linguistics Olympiad winter events officially opens today, December 14 (Monday)! Whether you want to sharpen your problem-solving skills, compete for a place on the national team, or enjoy solving linguistic puzzles with friends, you are welcome to join!
+      <br />
+      📣 Reminder: The submission deadline for high school nominations is tomorrow, December 15 (Tuesday)! Students applying through this pathway should complete their submissions before the deadline!
+      <br />
+      <br />
+      📚 High School Nominations｜Guaranteed Places in Round 2 and Bonus Points in Round 1
+      <br />
+      Application deadline: December 15, 2026 (Tuesday)
+      <br />
+      Eligibility: Senior high school students nationwide (Grade 10–12)
+      <br />
+      How to apply: Applicants must be jointly recommended by one English teacher and one mathematics or science teacher. Students attending school should contact the responsible office at their school. Homeschooled students should email their teacher recommendation letters directly to the official Taiwan IOL email address: ioltwtwiol@gmail.com
+      <br />
+      <br />
+      ❄️ Three Winter Events｜Registration Is Now Open!
+      <br />
+      <br />
+      📚 Advanced Logic Winter Camp｜Develop Advanced Problem-Solving Skills and Prepare for Round 1!
+      <br />
+      Dates: January 27 (Wednesday)–29 (Friday), 2027, 9:10–16:00 daily
+      <br />
+      Venue: National Taiwan University
+      <br />
+      Eligibility: Junior and senior high school students nationwide (Grades 7–12)
+      <br />
+      <a href="https://forms.gle/JwntdPeB7uKaQFLZA">【Registration Form】</a>
+      <br />
+      Discounts: Discounts are available for early bird registration by December 22 (Tuesday), group registration, returning students of our linguistics olympiad camps, and students who also register for Round 1!
+      <br />
+      <br />
+      📝 National Team Selection Round 1｜Put Your Skills to the Test—The Top 25% Advance to Round 2!
+      <br />
+      Date and time: January 30, 2027 (Saturday), 10:00–12:30
+      <br />
+      Venues:
+      <br />
+      Northern Taiwan｜National Taiwan University
+      <br />
+      Central Taiwan｜Feng Chia University
+      <br />
+      Southern Taiwan｜National Sun Yat-sen University
+      <br />
+      Eligibility: Junior and senior high school students nationwide (Grades 7–12)
+      <br />
+      How to register: Complete the Round 1 <a href="https://forms.gle/JwntdPeB7uKaQFLZA">【Registration Form】</a> and submit payment.
+      <br />
+      <br />
+      🏆 Fun Team Competition｜A Brand-New Event for Everyone Interested in Linguistics!
+      <br />
+      Date and time: January 30, 2027 (Saturday), 14:00–16:00
+      <br />
+      Venue: National Taiwan University
+      <br />
+      Eligibility: Open to everyone. Register as a team of 2–4, or register individually and be randomly assigned to a team at the venue on the day of the event.
+      <br />
+      <a href="https://forms.gle/2o25ucsMwnuQmsHL7">【Registration Form】</a>
+      <br />
+      Discounts: Discounts are available for early bird registration by December 22 (Tuesday) and group registration!
+      <br />
+      <br />
+      ⏰ Key Dates to Remember!
+      <br />
+      ・Tomorrow, December 15 (Tuesday)｜High school nomination submission deadline
+      <br />
+      ・December 22 (Tuesday)｜Early bird registration deadline for the Winter Camp and Fun Team Competition
+      <br />
+      ・January 8, 2027 (Friday)｜Registration deadline for all three winter events
+    </p>
+    <p>
+      <a href="/img/recent_attachments/2027_winter.jpg" target="_blank"><img src="/img/recent_attachments/2027_winter.jpg" alt="2027_winter" title="2027_winter" style={{width: "60%"}}/></a>
+    </p>
+  </div>
+</div>
+
 		  <div className="row faq-item d-flex align-items-stretch"> 
   <div className="col-lg-5">
     <i className='bx bxs-pin'></i>
