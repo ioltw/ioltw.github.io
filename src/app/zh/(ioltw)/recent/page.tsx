@@ -94,7 +94,7 @@ export default function Recent() {
 	  <br />
       報名資格：身分不限，可2至4人組隊報名，或單人報名，於活動當天現場隨機配對成組。
 	  <br />
-      報名表：https://docs.google.com/....../1T56tnIXz....../edit
+      <a href="https://forms.gle/2o25ucsMwnuQmsHL7">【報名表單】
 	  <br />
       優惠：12/22（二）前早鳥報名、團體報名的選手，皆可享有優惠！
 	  <br />
