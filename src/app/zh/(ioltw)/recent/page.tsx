@@ -35,6 +35,87 @@ export default function Recent() {
 		<div className="row faq-item d-flex align-items-stretch"> 
   <div className="col-lg-5">
     <i className='bx bxs-pin'></i>
+    <h4><b>2026/12/14 ✨寒假三大活動今天開放報名！高中學校推薦明天截止⏰ </b></h4>
+  </div>
+  <div className="col-lg-7">
+    <p>
+      2027年國際語奧寒假三大活動，今天 12/14（一）正式開放報名！想精進解題能力、挑戰國手選拔，或與夥伴一起體驗語言解謎的樂趣，都歡迎參加！
+      <br />
+      📣 同時提醒：高中學校推薦將於明天12/15（二）送件截止！ 有意透過學校推薦管道參加選拔的同學，請把握最後時間完成申請！
+      <br />
+	  <br />
+	  📚 高中學校推薦｜保障複賽名額，初賽成績加成
+	  <br />
+      申請截止日：2026/12/15（二）
+	  <br />
+      申請資格：全國高中生（G10~G12年級）
+	  <br />
+      申請方式：需由一名英語科老師及一名數理科老師共同推薦。非自學生請洽各校負責單位；自學生請自行將教師推薦信寄至臺灣語奧官方信箱：ioltwtwiol@gmail.com
+      <br />
+	  <br />
+	  ❄️ 寒假三大活動｜即日起開放報名！
+	  <br />
+	  <br />
+	  📚 進階邏輯冬令營｜學習進階解題能力，迎戰選拔初賽！
+      <br />
+	  時間：2027/1/27（三）至1/29（五），每日9:10–16:00
+	  <br />
+      地點：國立臺灣大學
+	  <br />
+      報名資格：全國國高中生（G7~G12年級）
+	  <br />
+      <a href="https://forms.gle/JwntdPeB7uKaQFLZA">【報名表單】
+	  <br />
+      優惠：12/22（二）前早鳥報名、團體報名、曾參加語奧營隊的舊生，以及同時報名初賽的同學，皆可享有優惠！
+	  <br />
+	  <br />
+	  📝 國手選拔初賽｜發揮個人實力，前25%晉級複賽！
+	  <br />
+	  時間：2027/1/30（六）10:00–12:30
+	  <br />
+	  地點：
+	  <br />
+	  北區｜國立臺灣大學
+	  <br />
+	  中區｜私立逢甲大學
+	  <br />
+	  南區｜國立中山大學  
+	  <br />
+	  報名資格：全國國高中生（G7~G12年級）
+	  <br />
+	  報名方式：填寫初賽 <a href="https://forms.gle/JwntdPeB7uKaQFLZA">【報名表單】，並完成繳費。
+	  <br />
+	  <br />
+	  🏆 趣味團體賽｜全新活動，歡迎對語言學有興趣的所有選手！
+      <br />
+	  時間：2027/1/30（六）14:00–16:00
+	  <br />
+	  地點：國立臺灣大學
+	  <br />
+      報名資格：身分不限，可2至4人組隊報名，或單人報名，於活動當天現場隨機配對成組。
+	  <br />
+      報名表：https://docs.google.com/....../1T56tnIXz....../edit
+	  <br />
+      優惠：12/22（二）前早鳥報名、團體報名的選手，皆可享有優惠！
+	  <br />
+	  <br />
+	  ⏰ 重要日期一次記！
+	  <br />
+	 ・明天12/15（二）｜高中學校推薦送件截止
+	  <br />
+	 ・12/22（二）｜冬令營、趣味團體賽早鳥優惠截止
+	  <br />
+	 ・2027/1/8（五）｜寒假三大活動報名截止  
+    </p>
+    <p>
+      <a href="/img/recent_attachments/2027_winter.jpg" target="_blank"><img src="/img/recent_attachments/2027_winter.jpg" alt="2027_winter" title="2027_winter" style={{width: "60%"}}/></a>
+    </p>
+  </div>
+</div>
+
+		<div className="row faq-item d-flex align-items-stretch"> 
+  <div className="col-lg-5">
+    <i className='bx bxs-pin'></i>
     <h4><b>2026/11/2 第五屆台灣中學生語言科學科展 結果公告！ </b></h4>
   </div>
   <div className="col-lg-7">
