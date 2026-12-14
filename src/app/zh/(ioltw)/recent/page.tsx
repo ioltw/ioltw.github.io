@@ -64,7 +64,7 @@ export default function Recent() {
 	  <br />
       報名資格：全國國高中生（G7~G12年級）
 	  <br />
-      <a href="https://forms.gle/JwntdPeB7uKaQFLZA">【報名表單】
+      <a href="https://forms.gle/JwntdPeB7uKaQFLZA">【報名表單】</a>
 	  <br />
       優惠：12/22（二）前早鳥報名、團體報名、曾參加語奧營隊的舊生，以及同時報名初賽的同學，皆可享有優惠！
 	  <br />
@@ -83,7 +83,7 @@ export default function Recent() {
 	  <br />
 	  報名資格：全國國高中生（G7~G12年級）
 	  <br />
-	  報名方式：填寫初賽 <a href="https://forms.gle/JwntdPeB7uKaQFLZA">【報名表單】，並完成繳費。
+	  報名方式：填寫初賽 <a href="https://forms.gle/JwntdPeB7uKaQFLZA">【報名表單】</a>，並完成繳費。
 	  <br />
 	  <br />
 	  🏆 趣味團體賽｜全新活動，歡迎對語言學有興趣的所有選手！
@@ -94,7 +94,7 @@ export default function Recent() {
 	  <br />
       報名資格：身分不限，可2至4人組隊報名，或單人報名，於活動當天現場隨機配對成組。
 	  <br />
-      <a href="https://forms.gle/2o25ucsMwnuQmsHL7">【報名表單】
+      <a href="https://forms.gle/2o25ucsMwnuQmsHL7">【報名表單】</a>
 	  <br />
       優惠：12/22（二）前早鳥報名、團體報名的選手，皆可享有優惠！
 	  <br />
