@@ -58,7 +58,7 @@ export default function AboutTol() {
                 <h5><strong>TOL 參賽資格</strong></h5>
                 <ol className="list-group list-group-numbered">
                   <li className="list-group-item border-0">我國政府核准立案之中學、海外僑校及臺商學校等在學學生(七年級至高中三年級)。</li>
-                  <li className="list-group-item border-0">2026 年 7 月 1 日之時點未滿 20 歲。</li>
+                  <li className="list-group-item border-0">2027 年 7 月 1 日之時點未滿 20 歲。</li>
                   <li className="list-group-item border-0">不具全球任一大專院校之學生身分，且不曾就讀於全球任一大專院校。</li>
                 </ol>
               </li>
@@ -89,8 +89,8 @@ export default function AboutTol() {
                   預計每年年底左右公告。
                 </p>
                 <a href="/pdf/2026TOL_rules.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline-danger">2026國際語言學奧林匹亞競賽台灣國手選拔賽說明簡章</a>
-                <a href="/pdf/2026TOL_nomination.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline-danger">2026國際語言學奧林匹亞競賽臺灣國手學校推薦辦法</a>
-                <a href="/pdf/2026TOL_nomination2.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline-danger">2026國際語言學奧林匹亞競賽臺灣國手自學生推薦辦法</a>
+                <a href="/pdf/2027TOL_nomination.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline-danger">2027國際語言學奧林匹亞競賽臺灣國手學校推薦辦法</a>
+                <a href="/pdf/2027TOL_nomination2.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline-danger">2027國際語言學奧林匹亞競賽臺灣國手自學生推薦辦法</a>
                 <a href="https://forms.gle/KNzQQDBM4wLgk3yM9" className="btn btn-outline-danger">前往台灣語奧全國初選報名系統</a>
               </li>
             </ul>
